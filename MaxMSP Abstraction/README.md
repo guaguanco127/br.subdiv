@@ -43,7 +43,7 @@ By saving your logic in an abstraction, you can create modules that can be used 
 
 ## <a name="Install"></a>How To Install
 
-1. Make sure you have Max 9 installed in your computer. And, make sure you are using a Max patch that is inside of a folder.
+1. Make sure you have Max 9 installed on your computer, and that your Max patch is saved inside a folder.
 
 2. Copy br.subdiv.1.0.maxpat into the same folder as the Max patch you are using. It is a single file: the gen~ filter is stored inside it.
 
